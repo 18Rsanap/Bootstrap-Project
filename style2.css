@@ -1,0 +1,217 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.img-fluid{
+    width: 40%;
+    height: 170px;
+}
+p{
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:black;
+    text-align: justify;
+    padding-top: 10px 0px;
+    width: 1100px;
+}
+
+.row{
+    width: 100%;
+}
+
+.row1{
+    padding-left: 270px;
+}
+
+.row1 h4{
+    padding-left: 210px;
+    color: rgb(220, 85, 85);
+    font-size: 40px;
+    font-weight: bold;
+    height: 50px;
+}
+
+#zoom{
+    width: 80%;
+}
+    
+.left{
+    width: 550px;
+    height: 300px;
+    background-color: white;
+    float: left;
+    padding-top:20px;
+
+}
+
+.right{
+    width: 530px;
+    height: 300px;
+    background-image: 100% 100%;
+    float: right;
+    padding-top: 20px;
+}
+
+h2{
+    padding: 10px 30px;
+    color:brown;
+    border: 3px dashed brown;
+    width: 1100px;
+    padding-left: 400px;
+    padding-top: 10px;
+    background-color:aqua;
+}
+
+h5{
+    width: 550px;
+    float: left;
+    padding-top: 100px;
+}
+
+.left-img{
+    height: 300px;
+    padding-top: 50px;
+    float: left;
+}
+
+.foot1 h6{
+    height: 50px;
+    width: 100%;
+    background-color:brown;
+    font-size: 25px;
+    padding-left: 500px;
+    padding-top: 10px;
+}
+
+
+.left h3{
+    color: brown;
+    font-size: 35px;
+}
+
+.right-img{
+  
+    text-align: justify;
+}
+
+.right-img p{
+    width: 550px;
+    float: left;
+    font-size: 35px;
+    text-align: justify;
+}
+.right-img h3{
+    padding-top: 65px;
+    padding-left:0px;
+    color: brown;
+    font-size: 35px;
+}
+
+.left1 h4{
+    padding-left: 70px;
+}
+
+.left h3 , p{
+    text-align: justify;
+}
+
+hr{
+    color: aqua;
+}
+
+.form{
+    width: 1000px;
+    height: 500px;
+    margin-left: 270px;
+    background-color: aquamarine;
+    border: 3px solid red;
+    margin-top: 20px;
+    border-radius: 2%;
+}
+
+.legend{
+        padding-left: 415px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+label{
+    margin-left: 100px;
+    margin-top: 10px;
+  font-size: 20px;
+}
+
+input{
+    margin-left: 10px;
+    margin-top: 10px;
+    border: dotted  2px red;
+    height: 50px;
+    padding-left: 25px;
+}
+
+.one{
+    margin-left: 10px;
+    margin-top: 5px;
+
+}
+
+.cont11 h1{
+    padding-left: 400px;
+    width: 100%;
+    background-color: aliceblue;
+    margin-top: 20px;
+}
+
+.btn1{
+    margin-left: 400px;
+    margin-top: 30px;
+}
+
+button{
+    background-color: red;
+    margin-top: 10px;
+   border: none;
+   width: 100px;
+   height: 40px;
+   border-radius: 10%;
+   font-size: 25px;
+
+}
+
+.cont11 p{
+    width: 1350px;
+    height: 300px;
+    padding-left: 200px;
+    padding-top: 30px;
+    color:brown;
+    font-size: 20px;
+}
+
+.cont h1{
+    margin-top: 20px;
+    padding-top: 5px;
+}
+
+footer h4{
+    width: 100%;
+    color: red;
+    background-color:rgb(66, 40, 129);
+    padding-left: 50px;
+    padding-top: 10px;
+}
+
+.namelist{
+    width: 100%;
+    height: 100px;
+    background-color: aqua;
+    padding-left: 50px;
+    padding-top: 20px;
+    color:beige ;
+    
+}
+
+.mybtn1{
+    margin-left: 430px;
+    margin-top:25px;
+}
